@@ -88,13 +88,13 @@ main {
 }
 
 .product-card {
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis: 240px;
   padding: 16px;
   border: 1px solid #d3dde6;
   border-radius: 12px;
   background-color: #ffffff;
-  flex-grow: 1;
-  flex-shrink: 1;
-  flex-basis: 240px;
 }
 .product-card img {
   width: 100%;
